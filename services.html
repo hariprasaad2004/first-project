@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Services | AquaPure</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-primary fixed-top shadow">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">AquaPure</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="products.html">Products</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    <div class="spacer"></div> 
+
+    <section class="py-5 bg-light-gray">
+        <div class="container">
+            <h2 class="text-center mb-5 display-5 text-primary fw-bold">Request a Service Appointment</h2>
+            <div class="row justify-content-center">
+                <div class="col-lg-7 col-md-9">
+                    <div class="card shadow p-4 card-form">
+                        <p class="lead text-center text-muted">Fill out the form below and we'll dispatch a technician to contact you shortly.</p>
+                        
+                        <form id="serviceRequestForm">
+                            <div class="mb-4">
+                                <label for="customerName" class="form-label fw-bold">Full Name</label>
+                                <input type="text" class="form-control" id="customerName" placeholder="Your Name" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="mobileNumber" class="form-label fw-bold">Mobile Number</label>
+                                <input type="tel" class="form-control" id="mobileNumber" placeholder="10 Digit Mobile Number" pattern="[0-9]{10}" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="brandName" class="form-label fw-bold">Purifier Brand Name (e.g., AquaPure RO Elite)</label>
+                                <input type="text" class="form-control" id="brandName" placeholder="Brand and Model of your Purifier" required>
+                            </div>
+                            <div class="mb-4">
+                                <label for="issueDetails" class="form-label fw-bold">Issue/Request Details</label>
+                                <textarea class="form-control" id="issueDetails" rows="4" placeholder="Describe the issue (e.g., leakage, no water flow, filter replacement)" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-lg w-100 custom-hover-effect">Submit Service Request</button>
+                        </form>
+
+                        <div id="successMessage" class="alert alert-success mt-4 text-center d-none" role="alert">
+                            ✅ **Request has been sent!** Please wait, our technician will contact you shortly.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-dark text-white py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2025 AquaPure Solutions. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

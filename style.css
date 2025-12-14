@@ -1,0 +1,125 @@
+/* Corporate Colors & Fonts */
+:root {
+    --primary-color: #007bff; /* Deep Blue for Trust & Water */
+    --secondary-color: #0056b3; /* Darker Blue for Buttons/Hover */
+    --accent-color: #28a745; /* Green for Health/Purity */
+    --text-dark: #343a40;
+    --text-light: #f8f9fa;
+    --bg-light-gray: #f4f7f9; /* Light background for sections */
+}
+
+/* Base Styling */
+body {
+    font-family: 'Roboto', sans-serif;
+    color: var(--text-dark);
+    background-color: var(--text-light);
+    padding-top: 0; 
+}
+
+/* Background Utility */
+.bg-light-gray {
+    background-color: var(--bg-light-gray) !important;
+}
+
+/* Nav Bar Styling */
+.navbar {
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+}
+
+/* Spacer for Fixed Navbar */
+.spacer {
+    height: 70px; /* Provides padding below the fixed navbar */
+    width: 100%;
+}
+
+/* Headings and Text */
+h1, h2, h3, h4 {
+    font-weight: 700;
+}
+
+/* Button Styling & Animation */
+.btn-primary {
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+    background-color: var(--secondary-color);
+    border-color: var(--secondary-color);
+    transform: translateY(-2px); /* Slight lift */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Animation Effects (Hover) --- */
+
+/* 🌊 Hover Animation for Cards (Home/Products) */
+.custom-hover-card {
+    transition: transform 0.4s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+    border: 1px solid #e9ecef;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.custom-hover-card:hover {
+    transform: translateY(-8px); /* Pronounced lift effect */
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.1); /* Clear shadow */
+    border-color: var(--primary-color);
+}
+
+/* Product Specific Styling */
+.product-image {
+    max-height: 200px;
+    object-fit: contain; 
+    width: 100%;
+}
+
+.feature-list {
+    min-height: 75px; 
+}
+
+
+/* --- Form Styling (Services Page) --- */
+.card-form {
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+
+.form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.25rem rgba(0, 123, 255, 0.25);
+}
+
+.alert-success {
+    background-color: #d4edda;
+    border-color: #c3e6cb;
+    color: #155724;
+    font-weight: bold;
+    /* transition: opacity 0.5s ease; (For JS visibility effect) */
+}
+
+/* --- Contact Page Styling --- */
+.contact-info-card {
+    border-left: 5px solid var(--primary-color);
+    text-align: left !important;
+    padding: 30px;
+    transition: all 0.3s ease;
+}
+
+.contact-info-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.bi {
+    /* Ensures Bootstrap Icons (if used) have the primary color */
+    color: var(--primary-color);
+}
